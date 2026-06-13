@@ -1,0 +1,263 @@
+<!-- CHAPTER 43 TO 48 PROBLEMS
+PROBLEM 1. -->
+
+
+<!-- <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>chapter 43 to 48 Problems</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a href="#" id="myLink">Click Me</a>
+
+   <script>
+document.getElementById("myLink").addEventListener("click", function () {
+    alert("Hello! Link clicked.");
+});
+</script>
+</body>
+</html> -->
+
+<!-- PROBLEM 2. -->
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Mobile Gallery</title>
+</head>
+<body>
+
+    <h2>Mobile Images</h2>
+
+    <img src="iphone-image.png"
+         alt="iPhone"
+         width="200"
+         onclick="showMessage('iPhone')">
+
+    <img src="samsung-mobile-phone-png-hd.png"
+         alt="Samsung"
+         width="200"
+         onclick="showMessage('Samsung')">
+
+    <img src="Oppo-mobile-phone-PNG.png"
+         alt="Oppo"
+         width="200"
+         onclick="showMessage('Oppo')">
+
+    <script>
+        function showMessage(mobileName) {
+            alert("Thanks for purchasing " + mobileName + " phone");
+        }
+    </script>
+
+</body>
+</html> -->
+
+<!-- PROBLEM 3. -->
+
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Records</title>
+    <style>
+        table {
+            border-collapse: collapse;
+            width: 60%;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 8px;
+            text-align: center;
+        }
+
+        button {
+            padding: 5px 10px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <h2>Student Records</h2>
+
+    <table id="studentTable">
+        <tr>
+            <th>Index</th>
+            <th>Name</th>
+            <th>Class</th>
+            <th>Action</th>
+        </tr>
+
+        <tr>
+            <td>1</td>
+            <td>Ali</td>
+            <td>10</td>
+            <td><button onclick="deleteRow(this)">Delete</button></td>
+        </tr>
+
+        <tr>
+            <td>2</td>
+            <td>Ahmed</td>
+            <td>10</td>
+            <td><button onclick="deleteRow(this)">Delete</button></td>
+        </tr>
+
+        <tr>
+            <td>3</td>
+            <td>Sara</td>
+            <td>9</td>
+            <td><button onclick="deleteRow(this)">Delete</button></td>
+        </tr>
+
+        <tr>
+            <td>4</td>
+            <td>Ayesha</td>
+            <td>8</td>
+            <td><button onclick="deleteRow(this)">Delete</button></td>
+        </tr>
+
+        <tr>
+            <td>5</td>
+            <td>Usman</td>
+            <td>10</td>
+            <td><button onclick="deleteRow(this)">Delete</button></td>
+        </tr>
+
+        <tr>
+            <td>6</td>
+            <td>Hina</td>
+            <td>9</td>
+            <td><button onclick="deleteRow(this)">Delete</button></td>
+        </tr>
+
+        <tr>
+            <td>7</td>
+            <td>Bilal</td>
+            <td>8</td>
+            <td><button onclick="deleteRow(this)">Delete</button></td>
+        </tr>
+
+        <tr>
+            <td>8</td>
+            <td>Zara</td>
+            <td>10</td>
+            <td><button onclick="deleteRow(this)">Delete</button></td>
+        </tr>
+
+        <tr>
+            <td>9</td>
+            <td>Hamza</td>
+            <td>9</td>
+            <td><button onclick="deleteRow(this)">Delete</button></td>
+        </tr>
+
+        <tr>
+            <td>10</td>
+            <td>Noor</td>
+            <td>8</td>
+            <td><button onclick="deleteRow(this)">Delete</button></td>
+        </tr>
+    </table>
+
+    <script>
+        function deleteRow(button) {
+            button.parentNode.parentNode.remove();
+        }
+    </script>
+
+</body>
+</html> -->
+
+<!-- PROBLEM 4. -->
+
+
+<!-- <!DOCTYPE html>
+<html>
+<head>
+    <title>Image Change on Hover</title>
+</head>
+<body>
+
+    <h2>Hover Over the Image</h2>
+
+    <img
+       src="iphone-image.png"
+         alt="iPhone"
+         width="200"
+        onmouseover="changeImage()"
+        onmouseout="resetImage()"
+        id="myImage"
+    >
+
+    <script>
+        function changeImage() {
+            document.getElementById("myImage").src =
+                "iphone-image.png";
+        }
+
+        function resetImage() {
+            document.getElementById("myImage").src =
+                "oppo-mobile-phone-PNG.png";
+        }
+    </script>
+
+</body>
+</html> -->
+
+<!-- PROBLEM 5. -->
+<!-- 
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Counter App</title>
+    <style>
+        body {
+            text-align: center;
+            font-family: Arial, sans-serif;
+            margin-top: 50px;
+        }
+
+        #counter {
+            font-size: 40px;
+            margin: 20px;
+        }
+
+        button {
+            padding: 10px 20px;
+            font-size: 18px;
+            margin: 5px;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Counter App</h1>
+
+    <div id="counter">0</div>
+
+    <button onclick="increase()">Increase</button>
+    <button onclick="decrease()">Decrease</button>
+
+    <script>
+        let count = 0;
+
+        function increase() {
+            count++;
+            document.getElementById("counter").innerHTML = count;
+        }
+
+        function decrease() {
+            count--;
+            document.getElementById("counter").innerHTML = count;
+        }
+    </script>
+
+</body>
+</html> -->
